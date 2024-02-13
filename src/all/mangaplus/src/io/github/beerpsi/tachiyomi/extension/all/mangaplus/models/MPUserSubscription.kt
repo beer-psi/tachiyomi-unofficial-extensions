@@ -1,8 +1,9 @@
 package io.github.beerpsi.tachiyomi.extension.all.mangaplus.models
 
 import kotlinx.serialization.Serializable
+import kotlinx.serialization.protobuf.ProtoNumber
 
 @Serializable
 data class MPUserSubscription(
-    val planType: String = "basic",
+    @ProtoNumber(1) val planType: String = "basic",
 )
